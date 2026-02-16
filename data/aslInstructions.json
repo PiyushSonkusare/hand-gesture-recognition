@@ -1,0 +1,182 @@
+{
+    "A": [
+        "Make a fist",
+        "Thumb rests on side",
+        "Palm faces forward"
+    ],
+    "B": [
+        "Fingers straight together",
+        "Thumb across palm",
+        "Palm forward"
+    ],
+    "C": [
+        "Curve fingers and thumb",
+        "Form 'C' shape",
+        "Palm sideways"
+    ],
+    "D": [
+        "Index finger up",
+        "Other fingers touch thumb",
+        "Palm forward"
+    ],
+    "E": [
+        "Curl fingers down",
+        "Thumb touches fingertips",
+        "Palm forward"
+    ],
+    "F": [
+        "Thumb touches index",
+        "Other fingers straight",
+        "Palm forward"
+    ],
+    "G": [
+        "Index finger sideways",
+        "Thumb parallel to index",
+        "Palm sideways"
+    ],
+    "H": [
+        "Index and middle sideways",
+        "Other fingers closed",
+        "Palm sideways"
+    ],
+    "I": [
+        "Little finger up",
+        "Other fingers closed",
+        "Palm forward"
+    ],
+    "J": [
+        "Little finger up",
+        "Draw letter J in air"
+    ],
+    "K": [
+        "Index and middle up",
+        "Thumb touches middle finger",
+        "Palm forward"
+    ],
+    "L": [
+        "Index up, thumb out",
+        "Form 'L' shape",
+        "Palm forward"
+    ],
+    "M": [
+        "Thumb under three fingers",
+        "Palm forward"
+    ],
+    "N": [
+        "Thumb under two fingers",
+        "Palm forward"
+    ],
+    "O": [
+        "Fingers touch thumb",
+        "Form 'O' shape"
+    ],
+    "P": [
+        "Like 'K' but downward",
+        "Palm down"
+    ],
+    "Q": [
+        "Like 'G' but downward",
+        "Palm down"
+    ],
+    "R": [
+        "Index and middle crossed",
+        "Other fingers closed",
+        "Palm forward"
+    ],
+    "S": [
+        "Make fist",
+        "Thumb across fingers"
+    ],
+    "T": [
+        "Make fist",
+        "Thumb between index and middle"
+    ],
+    "U": [
+        "Index and middle together",
+        "Palm forward"
+    ],
+    "V": [
+        "Index and middle apart",
+        "Palm forward"
+    ],
+    "W": [
+        "Three fingers up",
+        "Thumb and little closed"
+    ],
+    "X": [
+        "Index bent like hook",
+        "Other fingers closed"
+    ],
+    "Y": [
+        "Thumb and little out",
+        "Other fingers closed"
+    ],
+    "Z": [
+        "Index finger up",
+        "Draw 'Z' in air"
+    ],
+    "0": [
+        "Fingers touch thumb",
+        "Form circle shape"
+    ],
+    "1": [
+        "Index finger up",
+        "Other fingers closed"
+    ],
+    "2": [
+        "Index and middle up",
+        "Palm forward"
+    ],
+    "3": [
+        "Thumb, index, middle up"
+    ],
+    "4": [
+        "Four fingers up",
+        "Thumb closed"
+    ],
+    "5": [
+        "All fingers spread open"
+    ],
+    "6": [
+        "Thumb touches little finger"
+    ],
+    "7": [
+        "Thumb touches ring finger"
+    ],
+    "8": [
+        "Thumb touches middle finger"
+    ],
+    "9": [
+        "Thumb touches index finger"
+    ],
+    "Space": [
+        "Slight pause",
+        "Move hand slightly sideways"
+    ],
+    "Family": [
+        "Both hands make 'F'",
+        "Move in circle outward"
+    ],
+    "Yes": [
+        "Make fist",
+        "Move up and down"
+    ],
+    "No": [
+        "Index and middle tap thumb"
+    ],
+    "Water": [
+        "Make 'W' handshape",
+        "Tap chin twice"
+    ],
+    "Help": [
+        "Left palm up",
+        "Right thumbs-up on left",
+        "Move both upward"
+    ],
+    "Love": [
+        "Cross arms on chest"
+    ],
+    "You": [
+        "Point index finger forward"
+    ]
+}

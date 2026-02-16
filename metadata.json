@@ -1,0 +1,8 @@
+{
+  "name": "SignSense AI",
+  "description": "A real-time hand gesture recognition system designed for sign language communication (A-Z, 1-10), featuring AI-powered vision and text-to-speech.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
